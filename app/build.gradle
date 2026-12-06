@@ -1,0 +1,49 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.overnight.gesish'
+    // compileSdk は現在の標準構成 (Asrish 等) に合わせて 37。
+    // API 37 のプラットフォームは android-37.0 (マイナー版付き) として
+    // のみ提供されるため、release DSL で minorApiLevel まで指定する。
+    // 要 AGP 9.1.1 以降。実行要件は minSdk 27 / targetSdk 35
+    compileSdk {
+        version = release(37) {
+            it.minorApiLevel = 0
+        }
+    }
+
+    defaultConfig {
+        applicationId 'com.overnight.gesish'
+        minSdk 27
+        targetSdk 35
+        versionCode 39
+        versionName '0.38'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// Kotlin のコンパイル先を JVM 17 にそろえる
+tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+    }
+}
+
+// Android Studio が同期時に要求する内部タスクの受け皿 (Groovy DSL 構成用)
+tasks.register('prepareKotlinBuildScriptModel') {
+    description = 'Stub for Android Studio sync (Kotlin build script model)'
+}

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gesish</string>
+    <string name="accessibility_description">ジェスチャーに割り当てた動作（戻る・ホーム・リセントなど）を実行します</string>
+
+    <!-- ゾーン -->
+    <string name="zone_left_top">左端・上</string>
+    <string name="zone_left_middle">左端・中央</string>
+    <string name="zone_left_bottom">左端・下</string>
+    <string name="zone_right_top">右端・上</string>
+    <string name="zone_right_middle">右端・中央</string>
+    <string name="zone_right_bottom">右端・下</string>
+    <string name="zone_bottom_left">下端・左</string>
+    <string name="zone_bottom_center">下端・中央</string>
+    <string name="zone_bottom_right">下端・右</string>
+
+    <!-- ジェスチャーの種別 -->
+    <string name="kind_swipe">スワイプ</string>
+    <string name="kind_swipe_hold">スワイプホールド</string>
+    <string name="kind_hold">ホールド</string>
+    <string name="kind_tap">タップ</string>
+
+    <!-- 割り当て可能な動作 -->
+    <string name="action_none">なし</string>
+    <string name="action_back">戻る</string>
+    <string name="action_forward">進む</string>
+    <string name="action_home">ホーム</string>
+    <string name="action_drawer">ドロワー</string>
+    <string name="action_close">閉じる</string>
+    <string name="action_recents">リセント</string>
+    <string name="action_last_app">ラストアプリ</string>
+    <string name="action_split">画面分割</string>
+
+    <!-- エリア名・位置 -->
+    <string name="area_left">左端</string>
+    <string name="area_right">右端</string>
+    <string name="area_bottom">下端</string>
+    <string name="position_top">上</string>
+    <string name="position_center">中央</string>
+    <string name="position_bottom">下</string>
+    <string name="position_left">左</string>
+    <string name="position_right">右</string>
+
+    <!-- 設定画面 -->
+    <string name="intro_text">画面端の帯でジェスチャーを検出して、割り当てた動作を実行するアプリです（自分用。実行は動作ごとにユーザー補助と root を使い分け）。</string>
+    <string name="tab_settings">設定</string>
+    <string name="tab_actions">動作</string>
+    <string name="open_overlay_permission">「他のアプリの上に表示」許可を開く</string>
+    <string name="settings_heading">設定</string>
+    <string name="status_heading">状態</string>
+    <string name="width_label_format">%1$sの幅：%2$ddp</string>
+    <string name="swipe_distance_format">スワイプの距離：%1$ddp</string>
+    <string name="hold_time_format">ホールドの時間：%1$dms</string>
+    <string name="label_display_format">ラベル表示：%1$s</string>
+    <string name="rotate_follow_format">回転に追従：%1$s</string>
+    <string name="open_accessibility_settings">ユーザー補助の設定を開く</string>
+    <string name="root_test_button">root テスト（su -c id）</string>
+    <string name="root_test_running">root テスト実行中…</string>
+    <string name="root_test_result_format">root テスト結果：%1$s</string>
+    <string name="root_test_failed">root テスト結果：失敗（su が無いか、許可されていません）</string>
+    <string name="nav_checking">ナビバー：確認中…</string>
+    <string name="nav_hide">ナビバーを消す</string>
+    <string name="nav_install_note">モジュールを設置します（反映は再起動後）</string>
+    <string name="nav_restore">ナビバーを戻す</string>
+    <string name="nav_installed_note">モジュール設置済み。再起動するとバーが消え、消えたままになります</string>
+    <string name="nav_cancel_removal">解除を取り消す</string>
+    <string name="nav_removal_pending_note">解除は次の再起動で反映されます</string>
+    <string name="nav_unknown">ナビバー（状態不明）</string>
+    <string name="nav_unknown_note">root が許可されているか確認してください</string>
+    <string name="reboot_message">反映には再起動が必要です。再起動しますか？</string>
+    <string name="reboot_now">再起動する</string>
+    <string name="later">あとで</string>
+    <string name="status_no_overlay">状態：オーバーレイ許可がありません</string>
+    <string name="status_disabled">状態：無効（ジェスチャーは効きません）</string>
+    <string name="status_running">状態：有効（検出中。帯はこの画面でのみ表示）</string>
+    <string name="status_starting">状態：有効（サービス起動中…）</string>
+    <string name="enable">有効にする</string>
+    <string name="disable">無効にする</string>
+    <string name="a11y_on">ユーザー補助：有効（戻る・ホーム等は速い経路で実行されます）</string>
+    <string name="a11y_off">ユーザー補助：無効（全ての動作を root で実行します）</string>
+    <string name="tap_to_change">タップで変更</string>
+    <string name="app_list">アプリ一覧</string>
+    <string name="app_select">アプリ選択</string>
+    <string name="search_hint">検索</string>
+    <string name="no_launchable_apps">起動できるアプリが見つかりませんでした</string>
+    <string name="launch_app_format">%1$s を起動</string>
+    <string name="slot_row_format">%1$s：%2$s　→　%3$s</string>
+
+    <!-- サービス (通知・中央ラベル) -->
+    <string name="channel_name">ジェスチャー検出</string>
+    <string name="notif_title">Gesish 検出中</string>
+    <string name="notif_text">画面端の帯でジェスチャーを検出しています</string>
+    <string name="gesture_detect_format">%1$s：%2$s</string>
+    <string name="action_failed_format">%1$s（失敗）</string>
+</resources>
