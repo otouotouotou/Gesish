@@ -35,6 +35,12 @@ Only three slots are assigned out of the box, all on the bottom edge with Swipe:
 - The app's accessibility service enabled (without it, every action falls back to root)
 - Root
 
+### Disclaimer
+
+This app is provided "as is", without any warranty. Use it
+at your own risk. The author takes no responsibility for any
+damage or malfunction caused by using this app.
+
 ## Gesish
 
 画面端のジェスチャーアプリ（サブ端末用に試作したので機能少な目）です。当たり判定は画面端の細い帯だけに置き、それ以外の場所には何も重ねません。
@@ -69,3 +75,9 @@ Only three slots are assigned out of the box, all on the bottom edge with Swipe:
 - オーバーレイ許可（「他のアプリの上に表示」）
 - 本アプリのユーザー補助サービスの有効化（無効の場合は全ての動作が root 経由になります）
 - root
+
+### 免責事項
+
+使用は自己責任でお願いします。
+本アプリの使用によって生じた不具合・損害に
+ついて、作者は責任を負いません。
