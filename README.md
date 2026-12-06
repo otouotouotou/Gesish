@@ -2,7 +2,7 @@
 
 ## Gesish
 
-A personal edge-gesture app. It places thin strips only along the edges of the screen and detects gestures that start in them — nothing is overlaid anywhere else.
+An edge-gesture app — a prototype I built for a sub device, so the feature set is small. It places thin strips only along the edges of the screen and detects gestures that start in them — nothing is overlaid anywhere else.
 
 ### Zones and gestures
 
